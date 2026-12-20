@@ -1,0 +1,137 @@
+<circuit version="1.1.0-SR2" rev="260312" stepSize="1000000" stepsPS="1000000" NLsteps="100000" reaStep="1000000" animate="1" >
+
+<item itemtype="MCU" CircId="mega128-1" mainComp="false" Show_id="false" Show_Val="false" Pos="180,-120" rotation="0" hflip="1" vflip="1" label="ATmega128" idLabPos="0,-20" labelrot="0" valLabPos="-16,20" valLabRot="0" Frequency="16 MHz" Program="main.hex" Auto_Load="true" saveEepr="true" Logic_Symbol="false" Wdt_enabled="false" MainMcu="true" SerialMon="-1" />
+
+<item itemtype="Hd44780" CircId="Hd44780-2" mainComp="false" Show_id="false" Show_Val="false" Pos="0,-420" rotation="0" hflip="1" vflip="1" label="LCD0" idLabPos="70,-82" labelrot="0" valLabPos="-16,20" valLabRot="0" Rows="4" Cols="20" />
+
+<item itemtype="Hd44780" CircId="Hd44780-3" mainComp="false" Show_id="false" Show_Val="false" Pos="264,-420" rotation="0" hflip="1" vflip="1" label="LCD1" idLabPos="70,-82" labelrot="0" valLabPos="-16,20" valLabRot="0" Rows="4" Cols="20" />
+
+<item itemtype="Hd44780" CircId="Hd44780-4" mainComp="false" Show_id="false" Show_Val="false" Pos="0,-240" rotation="0" hflip="1" vflip="1" label="LCD2" idLabPos="70,-82" labelrot="0" valLabPos="-16,20" valLabRot="0" Rows="4" Cols="20" />
+
+<item itemtype="Hd44780" CircId="Hd44780-5" mainComp="false" Show_id="false" Show_Val="false" Pos="264,-240" rotation="0" hflip="1" vflip="1" label="LCD3" idLabPos="70,-82" labelrot="0" valLabPos="-16,20" valLabRot="0" Rows="4" Cols="20" />
+
+<item itemtype="Rail" CircId="Rail-6" mainComp="false" Show_id="true" Show_Val="false" Pos="196,72" rotation="0" hflip="1" vflip="1" label="+5V" idLabPos="-8,-20" labelrot="0" valLabPos="-12,6" valLabRot="0" Voltage="5 V" />
+
+<item itemtype="Switch" CircId="Switch-7" mainComp="false" Show_id="true" Show_Val="false" Pos="420,100" rotation="0" hflip="1" vflip="1" label="START / STOP" idLabPos="28,-8" labelrot="0" valLabPos="-16,20" valLabRot="0" Norm_Close="false" DT="false" Poles="1" Key="1" />
+
+<item itemtype="Ground" CircId="Ground-8" mainComp="false" Show_id="false" Show_Val="false" Pos="436,124" rotation="0" hflip="1" vflip="1" label="GND" idLabPos="-16,8" labelrot="0" valLabPos="-16,20" valLabRot="0" />
+
+<item itemtype="Push" CircId="Push-9" mainComp="false" Show_id="true" Show_Val="false" Pos="420,156" rotation="0" hflip="1" vflip="1" label="입차 (IN)" idLabPos="28,-8" labelrot="0" valLabPos="-16,20" valLabRot="0" Norm_Close="false" Poles="1" Key="2" />
+
+<item itemtype="Ground" CircId="Ground-10" mainComp="false" Show_id="false" Show_Val="false" Pos="436,180" rotation="0" hflip="1" vflip="1" label="GND" idLabPos="-16,8" labelrot="0" valLabPos="-16,20" valLabRot="0" />
+
+<item itemtype="Push" CircId="Push-11" mainComp="false" Show_id="true" Show_Val="false" Pos="420,212" rotation="0" hflip="1" vflip="1" label="출차 (OUT)" idLabPos="28,-8" labelrot="0" valLabPos="-16,20" valLabRot="0" Norm_Close="false" Poles="1" Key="3" />
+
+<item itemtype="Ground" CircId="Ground-12" mainComp="false" Show_id="false" Show_Val="false" Pos="436,236" rotation="0" hflip="1" vflip="1" label="GND" idLabPos="-16,8" labelrot="0" valLabPos="-16,20" valLabRot="0" />
+
+<item itemtype="TextComponent" CircId="TextComponent-13" mainComp="false" Show_id="false" Show_Val="false" Pos="-400,-420" rotation="0" hflip="1" vflip="1" label="TextComponent-13" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Margin="2 _px" Border="0 _px" Color="#ffffdc" Opacity="1" Font="Arial" Font_Color="#000000" Font_Size="11 _px" Fixed_Width="false" Text="주차장 한 층 (LCD 20x4 4개 &#x3D 40x8 지도)" />
+
+<item itemtype="TextComponent" CircId="TextComponent-14" mainComp="false" Show_id="false" Show_Val="false" Pos="-400,-403" rotation="0" hflip="1" vflip="1" label="TextComponent-14" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Margin="2 _px" Border="0 _px" Color="#ffffdc" Opacity="1" Font="Arial" Font_Color="#000000" Font_Size="11 _px" Fixed_Width="false" Text="위 2개 + 아래 2개를 이어 붙여 한 장의 지도" />
+
+<item itemtype="TextComponent" CircId="TextComponent-15" mainComp="false" Show_id="false" Show_Val="false" Pos="-400,-369" rotation="0" hflip="1" vflip="1" label="TextComponent-15" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Margin="2 _px" Border="0 _px" Color="#ffffdc" Opacity="1" Font="Arial" Font_Color="#000000" Font_Size="11 _px" Fixed_Width="false" Text="[1] START/STOP 스위치" />
+
+<item itemtype="TextComponent" CircId="TextComponent-16" mainComp="false" Show_id="false" Show_Val="false" Pos="-400,-352" rotation="0" hflip="1" vflip="1" label="TextComponent-16" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Margin="2 _px" Border="0 _px" Color="#ffffdc" Opacity="1" Font="Arial" Font_Color="#000000" Font_Size="11 _px" Fixed_Width="false" Text="     켜기: 시작(처음엔 차 3대 주차된 지도)" />
+
+<item itemtype="TextComponent" CircId="TextComponent-17" mainComp="false" Show_id="false" Show_Val="false" Pos="-400,-335" rotation="0" hflip="1" vflip="1" label="TextComponent-17" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Margin="2 _px" Border="0 _px" Color="#ffffdc" Opacity="1" Font="Arial" Font_Color="#000000" Font_Size="11 _px" Fixed_Width="false" Text="     끄기: STOP (차가 그 자리에서 멈춤)" />
+
+<item itemtype="TextComponent" CircId="TextComponent-18" mainComp="false" Show_id="false" Show_Val="false" Pos="-400,-318" rotation="0" hflip="1" vflip="1" label="TextComponent-18" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Margin="2 _px" Border="0 _px" Color="#ffffdc" Opacity="1" Font="Arial" Font_Color="#000000" Font_Size="11 _px" Fixed_Width="false" Text="     다시 켜기: 이어서 계속 움직임" />
+
+<item itemtype="TextComponent" CircId="TextComponent-19" mainComp="false" Show_id="false" Show_Val="false" Pos="-400,-301" rotation="0" hflip="1" vflip="1" label="TextComponent-19" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Margin="2 _px" Border="0 _px" Color="#ffffdc" Opacity="1" Font="Arial" Font_Color="#000000" Font_Size="11 _px" Fixed_Width="false" Text="[2] 입차 버튼: 차단기 열림, 0.5초마다 한 칸씩" />
+
+<item itemtype="TextComponent" CircId="TextComponent-20" mainComp="false" Show_id="false" Show_Val="false" Pos="-400,-284" rotation="0" hflip="1" vflip="1" label="TextComponent-20" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Margin="2 _px" Border="0 _px" Color="#ffffdc" Opacity="1" Font="Arial" Font_Color="#000000" Font_Size="11 _px" Fixed_Width="false" Text="     자동 이동해 무작위 빈칸에 주차" />
+
+<item itemtype="TextComponent" CircId="TextComponent-21" mainComp="false" Show_id="false" Show_Val="false" Pos="-400,-267" rotation="0" hflip="1" vflip="1" label="TextComponent-21" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Margin="2 _px" Border="0 _px" Color="#ffffdc" Opacity="1" Font="Arial" Font_Color="#000000" Font_Size="11 _px" Fixed_Width="false" Text="[3] 출차 버튼: 가장 오래된 차가 출구로 나감" />
+
+<item itemtype="TextComponent" CircId="TextComponent-22" mainComp="false" Show_id="false" Show_Val="false" Pos="-400,-250" rotation="0" hflip="1" vflip="1" label="TextComponent-22" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Margin="2 _px" Border="0 _px" Color="#ffffdc" Opacity="1" Font="Arial" Font_Color="#000000" Font_Size="11 _px" Fixed_Width="false" Text="만석이면 FULL, 차가 없으면 NO CAR 문구 깜빡임" />
+
+<item itemtype="TextComponent" CircId="TextComponent-23" mainComp="false" Show_id="false" Show_Val="false" Pos="-400,-233" rotation="0" hflip="1" vflip="1" label="TextComponent-23" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Margin="2 _px" Border="0 _px" Color="#ffffdc" Opacity="1" Font="Arial" Font_Color="#000000" Font_Size="11 _px" Fixed_Width="false" Text="(키보드 1, 2, 3 으로도 조작 가능)" />
+
+<item itemtype="TextComponent" CircId="TextComponent-24" mainComp="false" Show_id="false" Show_Val="false" Pos="-400,-199" rotation="0" hflip="1" vflip="1" label="TextComponent-24" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Margin="2 _px" Border="0 _px" Color="#ffffdc" Opacity="1" Font="Arial" Font_Color="#000000" Font_Size="11 _px" Fixed_Width="false" Text="지도 기호" />
+
+<item itemtype="TextComponent" CircId="TextComponent-25" mainComp="false" Show_id="false" Show_Val="false" Pos="-400,-182" rotation="0" hflip="1" vflip="1" label="TextComponent-25" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Margin="2 _px" Border="0 _px" Color="#ffffdc" Opacity="1" Font="Arial" Font_Color="#000000" Font_Size="11 _px" Fixed_Width="false" Text="  -&#x3E 입구 (2행, 입차 차단기)" />
+
+<item itemtype="TextComponent" CircId="TextComponent-26" mainComp="false" Show_id="false" Show_Val="false" Pos="-400,-165" rotation="0" hflip="1" vflip="1" label="TextComponent-26" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Margin="2 _px" Border="0 _px" Color="#ffffdc" Opacity="1" Font="Arial" Font_Color="#000000" Font_Size="11 _px" Fixed_Width="false" Text="  &#x3C- 출구 (5행, 출차 차단기)" />
+
+<item itemtype="TextComponent" CircId="TextComponent-27" mainComp="false" Show_id="false" Show_Val="false" Pos="-400,-148" rotation="0" hflip="1" vflip="1" label="TextComponent-27" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Margin="2 _px" Border="0 _px" Color="#ffffdc" Opacity="1" Font="Arial" Font_Color="#000000" Font_Size="11 _px" Fixed_Width="false" Text="  네모 칸 : 빈 주차면 (A~D줄 x 15칸 &#x3D 60칸)" />
+
+<item itemtype="TextComponent" CircId="TextComponent-28" mainComp="false" Show_id="false" Show_Val="false" Pos="-400,-131" rotation="0" hflip="1" vflip="1" label="TextComponent-28" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Margin="2 _px" Border="0 _px" Color="#ffffdc" Opacity="1" Font="Arial" Font_Color="#000000" Font_Size="11 _px" Fixed_Width="false" Text="  자동차  : 주차된 차 / 움직이는 차" />
+
+<item itemtype="TextComponent" CircId="TextComponent-29" mainComp="false" Show_id="false" Show_Val="false" Pos="-400,-114" rotation="0" hflip="1" vflip="1" label="TextComponent-29" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Margin="2 _px" Border="0 _px" Color="#ffffdc" Opacity="1" Font="Arial" Font_Color="#000000" Font_Size="11 _px" Fixed_Width="false" Text="  일방통행: 입구 → 오른쪽 → 아래 → 왼쪽 → 출구" />
+
+<item itemtype="TextComponent" CircId="TextComponent-30" mainComp="false" Show_id="false" Show_Val="false" Pos="-400,-80" rotation="0" hflip="1" vflip="1" label="TextComponent-30" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Margin="2 _px" Border="0 _px" Color="#ffffdc" Opacity="1" Font="Arial" Font_Color="#000000" Font_Size="11 _px" Fixed_Width="false" Text="LCD0: PORTB   LCD1: PORTC" />
+
+<item itemtype="TextComponent" CircId="TextComponent-31" mainComp="false" Show_id="false" Show_Val="false" Pos="-400,-63" rotation="0" hflip="1" vflip="1" label="TextComponent-31" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Margin="2 _px" Border="0 _px" Color="#ffffdc" Opacity="1" Font="Arial" Font_Color="#000000" Font_Size="11 _px" Fixed_Width="false" Text="LCD2: PORTE   LCD3: PORTF" />
+
+<item itemtype="TextComponent" CircId="TextComponent-32" mainComp="false" Show_id="false" Show_Val="false" Pos="-400,-46" rotation="0" hflip="1" vflip="1" label="TextComponent-32" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Margin="2 _px" Border="0 _px" Color="#ffffdc" Opacity="1" Font="Arial" Font_Color="#000000" Font_Size="11 _px" Fixed_Width="false" Text="버튼: START PD4, 입차 PD3, 출차 PD2" />
+
+<item itemtype="Connector" uid="connector-1" startpinid="Hd44780-2-PinRS" endpinid="mega128-1-PORTB6" pointList="16,-412,16,-404,-64,-404,-64,16,172,16" />
+
+<item itemtype="Connector" uid="connector-2" startpinid="Hd44780-2-PinRW" endpinid="mega128-1-PORTB5" pointList="24,-412,24,-396,-56,-396,-56,8,172,8" />
+
+<item itemtype="Connector" uid="connector-3" startpinid="Hd44780-2-PinEn" endpinid="mega128-1-PORTB4" pointList="32,-412,32,-388,-48,-388,-48,0,172,0" />
+
+<item itemtype="Connector" uid="connector-4" startpinid="Hd44780-2-dataPin4" endpinid="mega128-1-PORTB3" pointList="72,-412,72,-380,-40,-380,-40,-8,172,-8" />
+
+<item itemtype="Connector" uid="connector-5" startpinid="Hd44780-2-dataPin5" endpinid="mega128-1-PORTB2" pointList="80,-412,80,-372,-32,-372,-32,-16,172,-16" />
+
+<item itemtype="Connector" uid="connector-6" startpinid="Hd44780-2-dataPin6" endpinid="mega128-1-PORTB1" pointList="88,-412,88,-364,-24,-364,-24,-24,172,-24" />
+
+<item itemtype="Connector" uid="connector-8" startpinid="Hd44780-3-dataPin7" endpinid="mega128-1-PORTC0" pointList="360,-412,360,-404,576,-404,576,0,340,0" />
+
+<item itemtype="Connector" uid="connector-9" startpinid="Hd44780-3-dataPin6" endpinid="mega128-1-PORTC1" pointList="352,-412,352,-396,568,-396,568,-8,340,-8" />
+
+<item itemtype="Connector" uid="connector-10" startpinid="Hd44780-3-dataPin5" endpinid="mega128-1-PORTC2" pointList="344,-412,344,-388,560,-388,560,-16,340,-16" />
+
+<item itemtype="Connector" uid="connector-11" startpinid="Hd44780-3-dataPin4" endpinid="mega128-1-PORTC3" pointList="336,-412,336,-380,552,-380,552,-24,340,-24" />
+
+<item itemtype="Connector" uid="connector-12" startpinid="Hd44780-3-PinEn" endpinid="mega128-1-PORTC4" pointList="296,-412,296,-372,544,-372,544,-32,340,-32" />
+
+<item itemtype="Connector" uid="connector-13" startpinid="Hd44780-3-PinRW" endpinid="mega128-1-PORTC5" pointList="288,-412,288,-364,536,-364,536,-40,340,-40" />
+
+<item itemtype="Connector" uid="connector-14" startpinid="Hd44780-3-PinRS" endpinid="mega128-1-PORTC6" pointList="280,-412,280,-356,528,-356,528,-48,340,-48" />
+
+<item itemtype="Connector" uid="connector-15" startpinid="Hd44780-4-PinRS" endpinid="mega128-1-PORTE7" pointList="16,-232,16,-40,172,-40" />
+
+<item itemtype="Connector" uid="connector-16" startpinid="Hd44780-4-PinRW" endpinid="mega128-1-PORTE6" pointList="24,-232,24,-48,172,-48" />
+
+<item itemtype="Connector" uid="connector-17" startpinid="Hd44780-4-PinEn" endpinid="mega128-1-PORTE5" pointList="32,-232,32,-56,172,-56" />
+
+<item itemtype="Connector" uid="connector-18" startpinid="Hd44780-4-dataPin4" endpinid="mega128-1-PORTE4" pointList="72,-232,72,-64,172,-64" />
+
+<item itemtype="Connector" uid="connector-19" startpinid="Hd44780-4-dataPin5" endpinid="mega128-1-PORTE3" pointList="80,-232,80,-72,172,-72" />
+
+<item itemtype="Connector" uid="connector-20" startpinid="Hd44780-4-dataPin6" endpinid="mega128-1-PORTE2" pointList="88,-232,88,-80,172,-80" />
+
+<item itemtype="Connector" uid="connector-21" startpinid="Hd44780-4-dataPin7" endpinid="mega128-1-PORTE1" pointList="96,-232,96,-88,172,-88" />
+
+<item itemtype="Connector" uid="connector-22" startpinid="Hd44780-5-PinRS" endpinid="mega128-1-PORTF0" pointList="280,-232,280,-216,220,-216,220,-128" />
+
+<item itemtype="Connector" uid="connector-23" startpinid="Hd44780-5-PinRW" endpinid="mega128-1-PORTF1" pointList="288,-232,288,-208,228,-208,228,-128" />
+
+<item itemtype="Connector" uid="connector-24" startpinid="Hd44780-5-PinEn" endpinid="mega128-1-PORTF2" pointList="296,-232,296,-200,236,-200,236,-128" />
+
+<item itemtype="Connector" uid="connector-25" startpinid="Hd44780-5-dataPin4" endpinid="mega128-1-PORTF3" pointList="336,-232,336,-192,244,-192,244,-128" />
+
+<item itemtype="Connector" uid="connector-26" startpinid="Hd44780-5-dataPin5" endpinid="mega128-1-PORTF4" pointList="344,-232,344,-184,252,-184,252,-128" />
+
+<item itemtype="Connector" uid="connector-27" startpinid="Hd44780-5-dataPin6" endpinid="mega128-1-PORTF5" pointList="352,-232,352,-176,260,-176,260,-128" />
+
+<item itemtype="Connector" uid="connector-28" startpinid="Hd44780-5-dataPin7" endpinid="mega128-1-PORTF6" pointList="360,-232,360,-168,268,-168,268,-128" />
+
+<item itemtype="Connector" uid="connector-29" startpinid="mega128-1-RST" endpinid="Rail-6-outnod" pointList="220,40,220,72,212,72" />
+
+<item itemtype="Connector" uid="connector-30" startpinid="mega128-1-PORTD4" endpinid="Switch-7-pinP0" pointList="292,40,292,100,404,100" />
+
+<item itemtype="Connector" uid="connector-31" startpinid="Switch-7-switch0pinN" endpinid="Ground-8-Gnd" pointList="436,100,436,108" />
+
+<item itemtype="Connector" uid="connector-32" startpinid="mega128-1-PORTD3" endpinid="Push-9-pinP0" pointList="284,40,284,156,404,156" />
+
+<item itemtype="Connector" uid="connector-33" startpinid="Push-9-switch0pinN" endpinid="Ground-10-Gnd" pointList="436,156,436,164" />
+
+<item itemtype="Connector" uid="connector-34" startpinid="mega128-1-PORTD2" endpinid="Push-11-pinP0" pointList="276,40,276,212,404,212" />
+
+<item itemtype="Connector" uid="connector-35" startpinid="Push-11-switch0pinN" endpinid="Ground-12-Gnd" pointList="436,212,436,220" />
+
+<item itemtype="Connector" uid="connector-7" startpinid="Hd44780-2-dataPin7" endpinid="mega128-1-PORTB0" pointList="96,-412,96,-356,-16,-356,-16,-32,172,-32" />
+
+</circuit>
